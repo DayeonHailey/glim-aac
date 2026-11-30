@@ -35,7 +35,9 @@ communication interface without hand input.
 
 ## Custom PCB
 
-The v1 board integrates the acquisition chain and the MCU on a single board.
+- The v1 board integrates the acquisition chain and the MCU on a single board.
+- Size: 58mm x 35mm
+
 
 | Component | Role |
 |-----------|------|
@@ -53,10 +55,10 @@ The board was designed in KiCad.
 ## Hardware Files
 - **Schematic:**
   <br>
-  <img src = hardware/images/schematic.png />
+  <p align="center"><img src = hardware/images/schematic.png /></p>
 - **PCB layout:**
   <br>
-  <img src = hardware/images/pcb_v1.png width="400" />
+  <p align="center"><img src = hardware/images/pcb_v1.png width="400" /></p>
 
 ## Firmware
 
@@ -68,4 +70,4 @@ with an analog front end evaluation board and will be ported to the v1 board.
 
 ## Status
 
-Research prototype under development. Not a medical device.
+Research prototype under development.
