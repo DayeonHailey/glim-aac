@@ -51,9 +51,12 @@ The board was designed in KiCad.
 ![Rendering of the v1 board](hardware/images/v1_render.png)
 
 ## Hardware Files
-
-- Schematic: <img src = hardware/images/schematic.png />
-- PCB layout: <img src = hardware/images/pcb_v1.png width="400" />
+- **Schematic:**
+  <br>
+  <img src = hardware/images/schematic.png />
+- **PCB layout:**
+  <br>
+  <img src = hardware/images/pcb_v1.png width="400" />
 
 ## Firmware
 
