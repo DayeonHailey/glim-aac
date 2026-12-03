@@ -29,7 +29,7 @@ communication interface without hand input.
 ## System Overview
 
 ```
- Electrodes ─► Analog front end ──SPI──► nRF5340 ──UART / USB serial──► PC ─► Filter bank, gesture detection ─► UI
+ Electrodes ─► Analog front end/ADC ──SPI──► nRF5340 ──UART / USB serial──► PC ─► Filter bank, gesture detection ─► UI
               (ADS1298)                  firmware: acquisition + streaming
 ```
 
